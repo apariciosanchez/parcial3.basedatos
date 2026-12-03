@@ -1,0 +1,9 @@
+services:
+  aplicacion:
+    build: .
+    container_name: U20241028
+    ports:
+      - "9062:9062"
+    env_file:
+      - .env
+    restart: unless-stopped

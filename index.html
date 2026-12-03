@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RapidExpress SV</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <h1>Rapid<span>Express</span> SV</h1>
+      <nav class="tabs" id="tabs">
+        <button class="tab is-active" data-panel="clientes">Clientes</button>
+        <button class="tab" data-panel="repartidores">Repartidores</button>
+        <button class="tab" data-panel="envios">Envíos</button>
+        <button class="tab" data-panel="busquedas">Búsquedas</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section id="clientes" class="panel is-active"></section>
+    <section id="repartidores" class="panel"></section>
+    <section id="envios" class="panel"></section>
+    <section id="busquedas" class="panel"></section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
